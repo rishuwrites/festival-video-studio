@@ -84,8 +84,16 @@ function dispatchTodaysFestivalVideo() {
         if (!entry) {
           throw new Error("No festival video brief exists for " + festivalDate + ".");
         }
-        const monthSource = festivalDate.slice(5, 7) === "11" ? "drik_november" : "drik_december";
-        const sourceIds = Array.from(new Set([...(entry.source_ids || []), monthSource]));
+        const monthSources = {
+          "11": "drik_november",
+          "12": "drik_december",
+          "01": "drik_january"
+        };
+        const monthSource = monthSources[festivalDate.slice(5, 7)];
+        const sourceIds = Array.from(new Set([
+          ...(entry.source_ids || []),
+          ...(monthSource ? [monthSource] : [])
+        ]));
         const sources = sourceIds
           .map(sourceId => calendar.sources && calendar.sources[sourceId])
           .filter(source => source && source.title && source.url);

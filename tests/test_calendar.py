@@ -759,9 +759,14 @@ class FestivalCalendarTests(unittest.TestCase):
                 self.assertIn("evergreen", entry["date_confidence"].lower())
 
     def test_calendar_includes_monthly_panchang_source_and_event_list(self):
+        month_sources = {
+            "11": "drik_november",
+            "12": "drik_december",
+            "01": "drik_january",
+        }
         for entry in self.calendar["entries"]:
             with self.subTest(date=entry["date"]):
-                month_source = "drik_november" if entry["date"][5:7] == "11" else "drik_december"
+                month_source = month_sources[entry["date"][5:7]]
                 self.assertIn(month_source, entry["source_ids"])
                 self.assertIsInstance(entry["panchang_events"], list)
 
@@ -771,6 +776,11 @@ class FestivalCalendarTests(unittest.TestCase):
         self.assertIn("Karthigai Deepam (Tamil)", entries["2026-11-24"]["panchang_events"])
         self.assertIn("Gita Jayanti", entries["2026-12-20"]["panchang_events"])
         self.assertIn("Arudra Darshan (Tamil)", entries["2026-12-24"]["panchang_events"])
+        self.assertIn("Saphala Ekadashi", entries["2027-01-03"]["panchang_events"])
+        self.assertIn("Makara Sankranti", entries["2027-01-15"]["panchang_events"])
+        self.assertIn("Pausha Purnima", entries["2027-01-22"]["panchang_events"])
+        self.assertIn("Sakat Chauth", entries["2027-01-25"]["panchang_events"])
+        self.assertIn("Republic Day", entries["2027-01-26"]["panchang_events"])
 
 
 if __name__ == "__main__":

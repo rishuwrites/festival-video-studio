@@ -3,147 +3,235 @@
   "calendar_title": "India festival and culture video calendar",
   "calendar_year": 2026,
   "start_date": "2026-11-11",
-  "end_date": "2026-12-31",
+  "end_date": "2027-01-31",
   "timezone": "Asia/Kolkata",
   "default_scope": "India-wide cultural explainer, clearly distinguishing regional traditions",
   "daily_publish_time_ist": "09:00",
   "date_policy": "Hindu tithi observances use Drik Panchang's 2026 month listings, with date-specific pages where available; those detailed times are calculated for New Delhi and can vary by location. Other cultural and public observances use the linked event sources. Scripts must identify religious/regional scope, mention cross-source date conflicts, and never present a regional observance as nationwide. Entries with festival=null are evergreen culture topics, not claims that no festival occurs that day.",
   "sources": {
     "calendar_2026": {
-      "title": "Office Holidays — India holidays 2026",
-      "url": "https://www.officeholidays.com/countries/india/2026"
+        "title": "Office Holidays — India holidays 2026",
+        "url": "https://www.officeholidays.com/countries/india/2026"
     },
     "drik_november": {
-      "title": "Drik Panchang — 2026 November Hindu Festivals",
-      "url": "https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2026"
+        "title": "Drik Panchang — 2026 November Hindu Festivals",
+        "url": "https://www.drikpanchang.com/festivals/month/festivals-november.html?year=2026"
     },
     "drik_december": {
-      "title": "Drik Panchang — 2026 December Hindu Festivals",
-      "url": "https://www.drikpanchang.com/festivals/month/festivals-december.html?year=2026"
+        "title": "Drik Panchang — 2026 December Hindu Festivals",
+        "url": "https://www.drikpanchang.com/festivals/month/festivals-december.html?year=2026"
     },
     "drik_hindu_calendar": {
-      "title": "Drik Panchang — 2026 Hindu Calendar",
-      "url": "https://www.drikpanchang.com/calendars/hindu/hinducalendar.html?year=2026"
+        "title": "Drik Panchang — 2026 Hindu Calendar",
+        "url": "https://www.drikpanchang.com/calendars/hindu/hinducalendar.html?year=2026"
     },
     "drik_bhai_dooj": {
-      "title": "Drik Panchang — 2026 Bhai Dooj date and Tika time for New Delhi",
-      "url": "https://www.drikpanchang.com/festivals/bhai-dooj/bhai-dooj-date-time.html?year=2026"
+        "title": "Drik Panchang — 2026 Bhai Dooj date and Tika time for New Delhi",
+        "url": "https://www.drikpanchang.com/festivals/bhai-dooj/bhai-dooj-date-time.html?year=2026"
     },
     "drik_chhath": {
-      "title": "Drik Panchang — 2026 Chhath Puja date and time for New Delhi",
-      "url": "https://www.drikpanchang.com/festivals/chhath-puja/chhath-puja-date-time.html?year=2026"
+        "title": "Drik Panchang — 2026 Chhath Puja date and time for New Delhi",
+        "url": "https://www.drikpanchang.com/festivals/chhath-puja/chhath-puja-date-time.html?year=2026"
     },
     "drik_tulasi_vivah": {
-      "title": "Drik Panchang — 2026 Tulasi Vivah observance details and regional variations",
-      "url": "https://www.drikpanchang.com/festivals/tulasi-vivah/tulasi-vivah-date-time.html?year=2026"
+        "title": "Drik Panchang — 2026 Tulasi Vivah observance details and regional variations",
+        "url": "https://www.drikpanchang.com/festivals/tulasi-vivah/tulasi-vivah-date-time.html?year=2026"
     },
     "drik_karthigai": {
-      "title": "Drik Panchang — 2026 Karthigai Deepam date for New Delhi",
-      "url": "https://www.drikpanchang.com/festivals/karthigai-deepam/karthigai-deepam-date-time.html?year=2026"
+        "title": "Drik Panchang — 2026 Karthigai Deepam date for New Delhi",
+        "url": "https://www.drikpanchang.com/festivals/karthigai-deepam/karthigai-deepam-date-time.html?year=2026"
     },
     "drik_gita": {
-      "title": "Drik Panchang — 2026 Gita Jayanti date and time for New Delhi",
-      "url": "https://www.drikpanchang.com/festivals/gita-jayanti/gita-jayanti-date-time.html?year=2026"
+        "title": "Drik Panchang — 2026 Gita Jayanti date and time for New Delhi",
+        "url": "https://www.drikpanchang.com/festivals/gita-jayanti/gita-jayanti-date-time.html?year=2026"
     },
     "drik_vivah": {
-      "title": "Drik Panchang — 2026 Vivah Panchami date and time for New Delhi",
-      "url": "https://www.drikpanchang.com/festivals/vivah-panchami/vivah-panchami-date-time.html?year=2026"
+        "title": "Drik Panchang — 2026 Vivah Panchami date and time for New Delhi",
+        "url": "https://www.drikpanchang.com/festivals/vivah-panchami/vivah-panchami-date-time.html?year=2026"
     },
     "drik_dattatreya": {
-      "title": "Drik Panchang — 2026 Dattatreya Jayanti date and time for New Delhi",
-      "url": "https://www.drikpanchang.com/festivals/dattatreya/dattatreya-jayanti-date-time.html?year=2026"
+        "title": "Drik Panchang — 2026 Dattatreya Jayanti date and time for New Delhi",
+        "url": "https://www.drikpanchang.com/festivals/dattatreya/dattatreya-jayanti-date-time.html?year=2026"
     },
     "chhath_bihar": {
-      "title": "Bihar Tourism — Chhath Puja",
-      "url": "https://tourism.bihar.gov.in/en/experiences/festivals-and-fairs/festivals/chhath-puja"
+        "title": "Bihar Tourism — Chhath Puja",
+        "url": "https://tourism.bihar.gov.in/en/experiences/festivals-and-fairs/festivals/chhath-puja"
     },
     "chhath_2026": {
-      "title": "News18 — Chhath Puja 2026 dates, calendar and puja timings",
-      "url": "https://www.news18.com/lifestyle/events/chhath-puja-2026-calendar-when-is-chathh-puja-date-significance-rituals-sunset-and-sunrise-timings-aa-ws-ekl-9793820.html"
+        "title": "News18 — Chhath Puja 2026 dates, calendar and puja timings",
+        "url": "https://www.news18.com/lifestyle/events/chhath-puja-2026-calendar-when-is-chathh-puja-date-significance-rituals-sunset-and-sunrise-timings-aa-ws-ekl-9793820.html"
     },
     "chhath_overview": {
-      "title": "Office Holidays — Chhath Puja traditions",
-      "url": "https://www.officeholidays.com/holidays/india/chhath-puja"
+        "title": "Office Holidays — Chhath Puja traditions",
+        "url": "https://www.officeholidays.com/holidays/india/chhath-puja"
     },
     "wangala": {
-      "title": "Office Holidays — Wangala Festival traditions",
-      "url": "https://www.officeholidays.com/holidays/india/meghalaya/wangala"
+        "title": "Office Holidays — Wangala Festival traditions",
+        "url": "https://www.officeholidays.com/holidays/india/meghalaya/wangala"
     },
     "guru_nanak": {
-      "title": "Office Holidays — Guru Nanak's Birthday in India",
-      "url": "https://www.officeholidays.com/holidays/india/guru-nanak-birthday"
+        "title": "Office Holidays — Guru Nanak's Birthday in India",
+        "url": "https://www.officeholidays.com/holidays/india/guru-nanak-birthday"
     },
     "rasa_purnima": {
-      "title": "Office Holidays — Rasa Purnima in Odisha",
-      "url": "https://www.officeholidays.com/holidays/india/odisha/rasa-purnima"
+        "title": "Office Holidays — Rasa Purnima in Odisha",
+        "url": "https://www.officeholidays.com/holidays/india/odisha/rasa-purnima"
     },
     "kanakadasa": {
-      "title": "Office Holidays — Kanakadasa Jayanti in Karnataka",
-      "url": "https://www.officeholidays.com/holidays/india/karnataka/kanakadasa-jayanthi"
+        "title": "Office Holidays — Kanakadasa Jayanti in Karnataka",
+        "url": "https://www.officeholidays.com/holidays/india/karnataka/kanakadasa-jayanthi"
     },
     "losoong": {
-      "title": "Office Holidays — Losoong/Namsoong in Sikkim (source: Government of Sikkim)",
-      "url": "https://www.officeholidays.com/holidays/india/sikkim/losoongnamsoong"
+        "title": "Office Holidays — Losoong/Namsoong in Sikkim (source: Government of Sikkim)",
+        "url": "https://www.officeholidays.com/holidays/india/sikkim/losoongnamsoong"
     },
     "indigenous_faith": {
-      "title": "Office Holidays — Indigenous Faith Day in Arunachal Pradesh",
-      "url": "https://www.officeholidays.com/holidays/india/arunachal-pradesh/indigenous-faith-day"
+        "title": "Office Holidays — Indigenous Faith Day in Arunachal Pradesh",
+        "url": "https://www.officeholidays.com/holidays/india/arunachal-pradesh/indigenous-faith-day"
     },
     "asom_divas": {
-      "title": "Office Holidays — Asom Divas in Assam",
-      "url": "https://www.officeholidays.com/holidays/india/assam/asom-divas"
+        "title": "Office Holidays — Asom Divas in Assam",
+        "url": "https://www.officeholidays.com/holidays/india/assam/asom-divas"
     },
     "francis_xavier": {
-      "title": "Office Holidays — Feast of St. Francis Xavier in Goa",
-      "url": "https://www.officeholidays.com/holidays/india/goa/feast-of-st-francis-xavier"
+        "title": "Office Holidays — Feast of St. Francis Xavier in Goa",
+        "url": "https://www.officeholidays.com/holidays/india/goa/feast-of-st-francis-xavier"
     },
     "pa_togan": {
-      "title": "Office Holidays — Pa Togan Nengminza Sangma Day in Meghalaya",
-      "url": "https://www.officeholidays.com/holidays/india/meghalaya/pa-togan"
+        "title": "Office Holidays — Pa Togan Nengminza Sangma Day in Meghalaya",
+        "url": "https://www.officeholidays.com/holidays/india/meghalaya/pa-togan"
     },
     "guru_tegh_bahadur": {
-      "title": "Office Holidays — Martyrdom Day of Sri Guru Tegh Bahadur Ji in Punjab",
-      "url": "https://www.officeholidays.com/holidays/india/punjab/martyrdom-day-of-sri-guru-teg-bahadur-ji"
+        "title": "Office Holidays — Martyrdom Day of Sri Guru Tegh Bahadur Ji in Punjab",
+        "url": "https://www.officeholidays.com/holidays/india/punjab/martyrdom-day-of-sri-guru-teg-bahadur-ji"
     },
     "goa_liberation": {
-      "title": "Office Holidays — Goa Liberation Day",
-      "url": "https://www.officeholidays.com/holidays/india/goa/india-goa-liberation-day"
+        "title": "Office Holidays — Goa Liberation Day",
+        "url": "https://www.officeholidays.com/holidays/india/goa/india-goa-liberation-day"
     },
     "imam_ali": {
-      "title": "Office Holidays — Imam Ali's Birthday in Uttar Pradesh",
-      "url": "https://www.officeholidays.com/holidays/india/uttar-pradesh/imam-alis-birthday"
+        "title": "Office Holidays — Imam Ali's Birthday in Uttar Pradesh",
+        "url": "https://www.officeholidays.com/holidays/india/uttar-pradesh/imam-alis-birthday"
     },
     "christmas": {
-      "title": "Office Holidays — Christmas Day in India",
-      "url": "https://www.officeholidays.com/holidays/india/christmas-day"
+        "title": "Office Holidays — Christmas Day in India",
+        "url": "https://www.officeholidays.com/holidays/india/christmas-day"
     },
     "christmas_eve": {
-      "title": "Office Holidays — Christmas Eve in India",
-      "url": "https://www.officeholidays.com/holidays/india/christmas-eve"
+        "title": "Office Holidays — Christmas Eve in India",
+        "url": "https://www.officeholidays.com/holidays/india/christmas-eve"
     },
     "guru_gobind": {
-      "title": "Office Holidays — Guru Gobind Singh's Birthday",
-      "url": "https://www.officeholidays.com/holidays/india/punjab/guru-gobind-singh-jayanti"
+        "title": "Office Holidays — Guru Gobind Singh's Birthday",
+        "url": "https://www.officeholidays.com/holidays/india/punjab/guru-gobind-singh-jayanti"
     },
     "kiang_nangbah": {
-      "title": "Office Holidays — U Kiang Nangbah Day in Meghalaya",
-      "url": "https://www.officeholidays.com/holidays/india/meghalaya/u-kiang-nangbah"
+        "title": "Office Holidays — U Kiang Nangbah Day in Meghalaya",
+        "url": "https://www.officeholidays.com/holidays/india/meghalaya/u-kiang-nangbah"
     },
     "ningol": {
-      "title": "Office Holidays — Ningol Chakkouba in Manipur",
-      "url": "https://www.officeholidays.com/holidays/india/manipur/manipur-ningol-chakkouba"
+        "title": "Office Holidays — Ningol Chakkouba in Manipur",
+        "url": "https://www.officeholidays.com/holidays/india/manipur/manipur-ningol-chakkouba"
     },
     "evergreen_hindu": {
-      "title": "Encyclopaedia Britannica — Hinduism",
-      "url": "https://www.britannica.com/topic/Hinduism"
+        "title": "Encyclopaedia Britannica — Hinduism",
+        "url": "https://www.britannica.com/topic/Hinduism"
     },
     "evergreen_sikh": {
-      "title": "Encyclopaedia Britannica — Sikhism",
-      "url": "https://www.britannica.com/topic/Sikhism"
+        "title": "Encyclopaedia Britannica — Sikhism",
+        "url": "https://www.britannica.com/topic/Sikhism"
     },
     "evergreen_christmas": {
-      "title": "Encyclopaedia Britannica — Christmas",
-      "url": "https://www.britannica.com/topic/Christmas"
+        "title": "Encyclopaedia Britannica — Christmas",
+        "url": "https://www.britannica.com/topic/Christmas"
+    },
+    "calendar_2027": {
+        "title": "Office Holidays — India holidays 2027",
+        "url": "https://www.officeholidays.com/countries/india/2027"
+    },
+    "drik_january": {
+        "title": "Drik Panchang — 2027 January Hindu Festivals",
+        "url": "https://www.drikpanchang.com/festivals/month/festivals-january.html?year=2027"
+    },
+    "drik_hindu_calendar_2027": {
+        "title": "Drik Panchang — 2027 Hindu Calendar",
+        "url": "https://www.drikpanchang.com/calendars/hindu/hinducalendar.html?year=2027"
+    },
+    "drik_saphala_ekadashi": {
+        "title": "Drik Panchang — 2027 Saphala Ekadashi date and time for New Delhi",
+        "url": "https://www.drikpanchang.com/ekadashis/saphala/saphala-ekadashi-date-time.html?year=2027"
+    },
+    "drik_bhauma_pradosh_jan": {
+        "title": "Drik Panchang — Bhauma Pradosh Vrat (January 5, 2027)",
+        "url": "https://www.drikpanchang.com/vrats/pradosha/bhauma-pradosha/bhauma-pradosha-date-time.html?date=05/01/2027"
+    },
+    "drik_amavasya_2027": {
+        "title": "Drik Panchang — 2027 Amavasya dates",
+        "url": "https://www.drikpanchang.com/vrats/amavasyadates.html?year=2027"
+    },
+    "drik_vivekananda_2027": {
+        "title": "Drik Panchang — 2027 Swami Vivekananda Jayanti",
+        "url": "https://www.drikpanchang.com/calendars/indian/jayanti/swami-vivekananda/swami-vivekananda-jayanti.html?year=2027"
+    },
+    "drik_bhogi_2027": {
+        "title": "Drik Panchang — 2027 Bhogi Pandigai date and time",
+        "url": "https://www.drikpanchang.com/festivals/pongal/bhogi-pandigai-date-time.html?year=2027"
+    },
+    "drik_lohri_2027": {
+        "title": "Drik Panchang — 2027 Lohri date and time",
+        "url": "https://www.drikpanchang.com/calendars/indian/sikh-festivals/lohri/lohri-date-time.html?year=2027"
+    },
+    "drik_makar_sankranti_2027": {
+        "title": "Drik Panchang — 2027 Makar Sankranti date and time",
+        "url": "https://www.drikpanchang.com/sankranti/makar-sankranti-date-time.html?year=2027"
+    },
+    "drik_pongal_2027": {
+        "title": "Drik Panchang — 2027 Thai Pongal date and time",
+        "url": "https://www.drikpanchang.com/festivals/pongal/thai-pongal-date-time.html?year=2027"
+    },
+    "drik_magh_bihu_2027": {
+        "title": "Drik Panchang — 2027 Magh Bihu date and time",
+        "url": "https://www.drikpanchang.com/festivals/sankranti/magh-bihu/magh-bihu-date-time.html?year=2027"
+    },
+    "drik_guru_gobind_2027": {
+        "title": "Drik Panchang — 2027 Guru Gobind Singh Jayanti",
+        "url": "https://www.drikpanchang.com/calendars/indian/sikh-festivals/jayanti/guru-gobind-jayanti-date.html?year=2027"
+    },
+    "drik_mattu_pongal_2027": {
+        "title": "Drik Panchang — 2027 Mattu Pongal date and time",
+        "url": "https://www.drikpanchang.com/festivals/pongal/mattu-pongal-date-time.html?year=2027"
+    },
+    "drik_putrada_ekadashi_2027": {
+        "title": "Drik Panchang — 2027 Pausha Putrada Ekadashi date and time",
+        "url": "https://www.drikpanchang.com/ekadashis/putrada/pausha-putrada-ekadashi-date-time.html?year=2027"
+    },
+    "drik_budha_pradosh_jan": {
+        "title": "Drik Panchang — Budha Pradosh Vrat (January 20, 2027)",
+        "url": "https://www.drikpanchang.com/vrats/pradosha/budha-pradosha/budha-pradosha-date-time.html?date=20/01/2027"
+    },
+    "drik_pausha_purnima_2027": {
+        "title": "Drik Panchang — 2027 Pausha Purnima date and time",
+        "url": "https://www.drikpanchang.com/purnima/paush/paush-purnima-date-time.html?year=2027"
+    },
+    "drik_shakambhari_2027": {
+        "title": "Drik Panchang — 2027 Shakambhari Purnima date and time",
+        "url": "https://www.drikpanchang.com/navratri/shakambari/shakambari-purnima-date-time.html?year=2027"
+    },
+    "drik_bose_2027": {
+        "title": "Drik Panchang — 2027 Subhas Chandra Bose Jayanti",
+        "url": "https://www.drikpanchang.com/calendars/indian/jayanti/subhas-chandra-bose/subhas-chandra-bose-jayanti.html?year=2027"
+    },
+    "drik_sakat_chauth_2027": {
+        "title": "Drik Panchang — 2027 Sakat Chauth date and time",
+        "url": "https://www.drikpanchang.com/festivals/sakat-chauth/sakat-chauth-date-time.html?year=2027"
+    },
+    "drik_lambodara_2027": {
+        "title": "Drik Panchang — 2027 Lambodara Sankashti Chaturthi date and time",
+        "url": "https://www.drikpanchang.com/sankashti/lambodara/lambodara-sankashti-date-time.html?year=2027"
+    },
+    "drik_republic_day_2027": {
+        "title": "Drik Panchang — 2027 Republic Day",
+        "url": "https://www.drikpanchang.com/calendars/indian/national-holidays/republic-day/republic-day-date-time.html?year=2027"
     }
   },
   "entries": [
@@ -197,6 +285,37 @@
     {"date":"2026-12-28","topic":"Guru Gobind Singh Jayanti: the tenth Sikh Guru and the Khalsa","festival":"Parkash Gurpurab Sri Guru Gobind Singh Ji","date_confidence":"Listed in Punjab on December 28, 2026; Nanakshahi and regional observance dates can differ.","scope":"Punjab/Sikh history; verify the locally followed calendar before giving date-specific ritual details.","research_notes":"The 2026 India holiday listing places Parkash Gurpurab Sri Guru Gobind Singh Ji in Punjab on December 28. Explain Sikh historical context and note that Guru Gobind Singh Jayanti observance dates can differ across calendars; do not treat the public-holiday listing as a universal date.","source_ids":["calendar_2026","guru_gobind","evergreen_sikh","drik_december"],"panchang_events":[]},
     {"date":"2026-12-29","topic":"The Khalsa: community, identity and Sikh history","festival":null,"date_confidence":"Evergreen cultural topic; not a claim that a festival occurs today.","scope":"Sikh history, with traditions explained respectfully.","research_notes":"Use Guru Gobind Singh and the Khalsa as a historical topic, checking details against reliable Sikh sources. Distinguish historical facts from religious belief and avoid implying every Sikh follows the same local customs.","source_ids":["guru_gobind","evergreen_sikh","drik_december"],"panchang_events":[]},
     {"date":"2026-12-30","topic":"Kalashtami: monthly observance and regional practice","festival":"Kalashtami","date_confidence":"Listed in Drik Panchang's 2026 monthly calendar; its detailed tithi calculations use New Delhi and may vary by location or panchang.","scope":"Hindu observance; customs and calendar details vary.","research_notes":"The Drik Panchang 2026 monthly listing includes: Kalashtami. Feature the selected observance with its actual regional or religious scope. Do not present one panchang date as universal; the monthly listing uses New Delhi calculations and observance may vary by location. Verify specific ritual details with reliable community or event sources before stating them.","source_ids":["drik_december","drik_hindu_calendar"],"panchang_events":["Kalashtami"]},
-    {"date":"2026-12-31","topic":"New Year's Eve in India: calendars, communities and year-end traditions","festival":"New Year's Eve","date_confidence":"December 31 is the Gregorian calendar's year-end; the holiday listing is regional in Mizoram.","scope":"Pan-India seasonal feature, distinguishing Gregorian New Year from regional and religious calendars.","research_notes":"December 31 marks the end of the Gregorian calendar year; the 2026 India holiday list records New Year's Eve as a regional holiday in Mizoram. Explain that many communities also follow other calendar new years and avoid calling December 31 a universal traditional Indian festival.","source_ids":["calendar_2026","evergreen_hindu","evergreen_christmas","drik_december"],"panchang_events":[]}
+    {"date":"2026-12-31","topic":"New Year's Eve in India: calendars, communities and year-end traditions","festival":"New Year's Eve","date_confidence":"December 31 is the Gregorian calendar's year-end; the holiday listing is regional in Mizoram.","scope":"Pan-India seasonal feature, distinguishing Gregorian New Year from regional and religious calendars.","research_notes":"December 31 marks the end of the Gregorian calendar year; the 2026 India holiday list records New Year's Eve as a regional holiday in Mizoram. Explain that many communities also follow other calendar new years and avoid calling December 31 a universal traditional Indian festival.","source_ids":["calendar_2026","evergreen_hindu","evergreen_christmas","drik_december"],"panchang_events":[]},
+    {"date":"2027-01-01","topic":"New Year's Day in India: regional public holidays and calendar diversity","festival":"New Year's Day","date_confidence":"January 1, 2027 is the Gregorian New Year; listed as a regional or restricted holiday in several Indian states and UTs.","scope":"India-wide cultural explainer, distinguishing Gregorian New Year from regional lunar and solar new-year traditions.","research_notes":"January 1 marks the Gregorian New Year and appears as a regional or restricted holiday in select states such as northeastern states, Tamil Nadu, Sikkim, and Puducherry. Explain how communities across India mark January 1 alongside distinct traditional solar and lunar new years in other months; do not claim January 1 is a uniform traditional Hindu festival.","source_ids":["calendar_2027","evergreen_hindu","drik_january","drik_hindu_calendar_2027"],"panchang_events":[]},
+    {"date":"2027-01-02","topic":"Mannam Jayanthi: social reform and regional remembrance in Kerala","festival":"Mannam Jayanthi","date_confidence":"Listed as a regional holiday in Kerala on January 2, 2027.","scope":"Kerala-specific historical and social remembrance; do not present it as a nationwide religious festival.","research_notes":"The 2027 India holiday calendar lists Mannam Jayanthi in Kerala on January 2, honoring social reformer Mannathu Padmanabhan. Present the observance with accurate Kerala context and verified historical background without inventing religious rituals or claiming pan-India observance.","source_ids":["calendar_2027","evergreen_hindu","drik_january"],"panchang_events":[]},
+    {"date":"2027-01-03","topic":"Saphala Ekadashi: Pausha Krishna Ekadashi vrat and traditions","festival":"Saphala Ekadashi","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 3; detailed tithi timings use New Delhi and can vary by city.","scope":"Hindu Ekadashi observance; fasting customs, parana rules, and regional calendars vary across India, with focus on UP and Bihar.","research_notes":"Drik Panchang's January 2027 listing places Saphala Ekadashi on Pausha Krishna Ekadashi, January 3, 2027. Explain Vishnu worship, traditional vrat stories, and general fasting practices without giving medical advice or claiming one city's parana timing applies nationwide.","source_ids":["drik_january","drik_hindu_calendar_2027","drik_saphala_ekadashi"],"panchang_events":["Saphala Ekadashi"]},
+    {"date":"2027-01-04","topic":"Krishna Matsya Dwadashi: Dwadashi traditions and Ekadashi parana","festival":"Krishna Matsya Dwadashi","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 4; detailed calculations use New Delhi and may vary by location.","scope":"Hindu Dwadashi observance; explain both Krishna Matsya Dwadashi traditions and general Ekadashi parana practices with regional caveats.","research_notes":"Drik Panchang lists Krishna Matsya Dwadashi on January 4, 2027 (Pausha Krishna Dwadashi), the day following Saphala Ekadashi. Explain the Vaishnava context of Matsya Dwadashi and how devotees conclude Ekadashi fasts on Dwadashi according to local sunrise and panchang timings.","source_ids":["drik_january","drik_hindu_calendar_2027","evergreen_hindu"],"panchang_events":["Krishna Matsya Dwadashi"]},
+    {"date":"2027-01-05","topic":"Bhauma Pradosh Vrat and Masik Shivaratri: Pausha evening worship","festival":"Bhauma Pradosh Vrat","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 5; detailed calculations use New Delhi and may vary by location.","scope":"Hindu Shiva observances; keep Bhauma Pradosh Vrat and Masik Shivaratri distinct and note city-specific twilight timings.","research_notes":"Drik Panchang's January 2027 listing includes both Bhauma Pradosh Vrat (Pausha Krishna Trayodashi) and Masik Shivaratri (Pausha Krishna Chaturdashi) on January 5, 2027. Explain why Pradosh falls during twilight (pradosh kaal) while Masik Shivaratri focuses on night worship (nishita kaal), and note that timings vary by city.","source_ids":["drik_january","drik_hindu_calendar_2027","drik_bhauma_pradosh_jan"],"panchang_events":["Bhauma Pradosh Vrat","Masik Shivaratri"]},
+    {"date":"2027-01-06","topic":"Pradosh and Masik Shivaratri: how twilight and midnight worship differ","festival":null,"date_confidence":"Evergreen cultural explainer, not a claim that a festival occurs on January 6.","scope":"Pan-India Hindu devotional customs, including household and temple practices in Uttar Pradesh and Bihar.","research_notes":"Explain the difference between Pradosh Vrat (centered on sunset/twilight Trayodashi) and Masik Shivaratri (centered on midnight Chaturdashi), illustrating why two monthly Shiva observances can land on the same or adjacent calendar dates. Do not present one region's puja sequence as universal.","source_ids":["drik_january","drik_bhauma_pradosh_jan","evergreen_hindu"],"panchang_events":[]},
+    {"date":"2027-01-07","topic":"Pausha Amavasya and Tamil Hanuman Jayanti: distinct regional observances","festival":"Pausha Amavasya","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 7; regional lunar-month names (Pausha vs Magha) vary by Amanta and Purnimanta systems.","scope":"India-wide explainer with focus on North Indian Pausha/Magha Amavasya customs and distinct Tamil Hanuman Jayanti traditions.","research_notes":"Drik Panchang's January 2027 listing records Pausha Amavasya, Darsha Amavasya, Anvadhan, and Hanuman Jayanti (Tamil) on January 7, 2027. Feature Pausha Amavasya's pitru-tarpan, snana, and charity traditions in North India, clearly note the Amanta vs Purnimanta month-naming difference, and keep Tamil Hanuman Jayanti (Margazhi Moola) distinct.","source_ids":["drik_january","drik_hindu_calendar_2027","drik_amavasya_2027"],"panchang_events":["Pausha Amavasya","Darsha Amavasya","Anvadhan","Hanuman Jayanti (Tamil)"]},
+    {"date":"2027-01-08","topic":"Amanta vs Purnimanta calendars: why Hindu month names differ across India","festival":"Ishti","date_confidence":"Ishti is listed in Drik Panchang's 2027 monthly calendar on January 8; New Delhi calculations may differ by location.","scope":"India-wide calendar explainer comparing North Indian Purnimanta months (UP, Bihar) with western/southern Amanta months.","research_notes":"Drik Panchang lists Ishti on January 8, 2027, following Pausha Amavasya. Use this marker to explain Ishti in traditional ritual calendars and clarify why North Indian Purnimanta calendars and western/southern Amanta calendars name the same Krishna Paksha differently.","source_ids":["drik_january","drik_hindu_calendar_2027","evergreen_hindu"],"panchang_events":["Ishti"]},
+    {"date":"2027-01-09","topic":"Chandra Darshana: Shukla Pratipada moon-sighting traditions","festival":"Chandra Darshana","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 9; visibility and evening timings vary by city.","scope":"Hindu lunar-calendar observance across regions; note that actual crescent visibility depends on local horizon and weather.","research_notes":"Drik Panchang lists Chandra Darshana (Pausha Shukla Pratipada) on January 9, 2027. Explain the cultural tradition of viewing the waxing crescent moon after Amavasya, regional customs associated with moonrise, and why sunset/moonset windows are city-specific.","source_ids":["drik_january","drik_hindu_calendar_2027","evergreen_hindu"],"panchang_events":["Chandra Darshana"]},
+    {"date":"2027-01-10","topic":"India's January harvest season: how Makar Sankranti, Pongal, Lohri and Magh Bihu connect","festival":null,"date_confidence":"Evergreen seasonal explainer; the 2027 harvest festivals occur on January 14–16.","scope":"Pan-India overview comparing UP/Bihar Khichdi, Punjab Lohri, Tamil Pongal, and Assam Magh Bihu without merging their distinct customs.","research_notes":"Introduce India's mid-January winter harvest cycle ahead of January 14–16, 2027. Distinguish solar-based harvest traditions across states (Uttar Pradesh, Bihar, Punjab, Tamil Nadu, Assam) and emphasize that each community has its own songs, foods, and dates.","source_ids":["drik_january","drik_makar_sankranti_2027","drik_pongal_2027","drik_magh_bihu_2027"],"panchang_events":[]},
+    {"date":"2027-01-11","topic":"Vighneshvara Chaturthi: Pausha Shukla Vinayaka Chaturthi observance","festival":"Vighneshvara Chaturthi","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 11; detailed timings use New Delhi and vary by city.","scope":"Hindu Ganesha observance; distinguish daytime Shukla Vinayaka Chaturthi from moonrise-based Krishna Sankashti Chaturthi.","research_notes":"Drik Panchang lists Vighneshvara Chaturthi (Pausha Shukla Chaturthi) on January 11, 2027. Explain monthly Vinayaka Chaturthi worship customs and contrast them with Krishna Paksha Sankashti Chaturthi, reminding viewers that exact madhyahna puja windows depend on their city's panchang.","source_ids":["drik_january","drik_hindu_calendar_2027","evergreen_hindu"],"panchang_events":["Vighneshvara Chaturthi"]},
+    {"date":"2027-01-12","topic":"Swami Vivekananda Jayanti and National Youth Day: legacy and observance","festival":"Swami Vivekananda Jayanti","date_confidence":"Fixed Gregorian date on January 12, 2027; traditional tithi-based Jayanti falls separately on January 28.","scope":"India-wide cultural and historical feature; note both the Gregorian National Youth Day and the separate lunar-tithi observance.","research_notes":"Drik Panchang lists both Swami Vivekananda Jayanti and National Youth Day on January 12, 2027, while also listing the Samvat tithi-based Vivekananda Jayanti on January 28. Present verified biographical context on Swami Vivekananda and India's National Youth Day observances without overstating unverified anecdotes.","source_ids":["drik_january","drik_vivekananda_2027","calendar_2027"],"panchang_events":["Swami Vivekananda Jayanti","National Youth Day"]},
+    {"date":"2027-01-13","topic":"Skanda Sashti: Pausha Shukla Shashthi Kartikeya traditions","festival":"Skanda Sashti","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 13; timings use New Delhi and vary by location.","scope":"Hindu Kartikeya/Murugan observance; highlight South Indian and pan-Indian Shashthi customs without claiming one ritual applies everywhere.","research_notes":"Drik Panchang lists Skanda Sashti (Pausha Shukla Shashthi) on January 13, 2027. Explain the monthly Shashthi devotion dedicated to Lord Kartikeya/Subrahmanya, distinguishing regional traditions and noting that local panchang timings vary.","source_ids":["drik_january","drik_hindu_calendar_2027","evergreen_hindu"],"panchang_events":["Skanda Sashti"]},
+    {"date":"2027-01-14","topic":"Lohri and Bhogi Pandigai: eve of Makar Sankranti and regional date notes","festival":"Lohri","date_confidence":"Drik Panchang places Lohri and Bhogi Pandigai on January 14, 2027; some regional holiday calendars mark Bhogi on Jan 13–14 or Makar Sankranti on Jan 14.","scope":"Regional traditions in Punjab/North India (Lohri) and South India (Bhogi), kept distinct with UP/Bihar pre-Sankranti context.","research_notes":"Drik Panchang places Lohri and Bhogi Pandigai on January 14, 2027 (the day before Makar Sankranti on Jan 15), while some state holiday lists mark Bhogi on Jan 13–14 and Makar Sankranti on Jan 14 due to the evening solar ingress on Jan 14. Explain Lohri's bonfire and harvest traditions alongside Bhogi's distinct South Indian customs, and clarify the Jan 14 vs Jan 15 calendar overlap.","source_ids":["drik_january","drik_lohri_2027","drik_bhogi_2027","calendar_2027"],"panchang_events":["Bhogi Pandigai","Lohri"]},
+    {"date":"2027-01-15","topic":"Makar Sankranti 2027: Uttarayana, Khichdi Parv, Pongal and Magh Bihu","festival":"Makar Sankranti","date_confidence":"Drik Panchang lists Makara Sankranti, Pongal, Magh Bihu, Uttarayana, Makaravilakku, and Guru Gobind Singh Jayanti on Jan 15, 2027 (some holiday calendars list Makar Sankranti on Jan 14).","scope":"India-wide explainer with special focus on UP and Bihar (Khichdi Parv, Ganga snan, tilkut, dahi-chura) while distinguishing Pongal, Magh Bihu, and Guru Gobind Singh Jayanti.","research_notes":"Drik Panchang places Makara Sankranti on Friday, January 15, 2027 (following the Sun's transit into Makara on the evening of Jan 14), along with Pongal, Uttarayana, Makaravilakku, Magh Bihu, and Guru Gobind Singh Jayanti. Explain UP and Bihar traditions (Khichdi, til-gud, dahi-chura, river snan, kite flying), mention the Jan 14 vs Jan 15 calendar difference transparently, and keep Tamil, Assamese, Kerala, and Sikh observances clearly distinguished.","source_ids":["drik_january","drik_makar_sankranti_2027","drik_pongal_2027","drik_magh_bihu_2027","drik_guru_gobind_2027","calendar_2027"],"panchang_events":["Makara Sankranti","Pongal","Uttarayana","Makaravilakku","Magh Bihu","Guru Gobind Singh Jayanti"]},
+    {"date":"2027-01-16","topic":"Mattu Pongal, Banada Ashtami and Masik Durgashtami: regional traditions","festival":"Mattu Pongal","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 16; regional solar and lunar observances vary.","scope":"Tamil Nadu's Mattu Pongal cattle-thanksgiving customs kept distinct from Banada Ashtami and Masik Durgashtami.","research_notes":"Drik Panchang lists Mattu Pongal (solar calendar), Banada Ashtami, and Masik Durgashtami on January 16, 2027. Focus on Mattu Pongal's rural agricultural gratitude toward cattle in Tamil traditions, and briefly identify Banada Ashtami and Masik Durgashtami as separate lunar observances.","source_ids":["drik_january","drik_mattu_pongal_2027","drik_hindu_calendar_2027"],"panchang_events":["Mattu Pongal","Banada Ashtami","Masik Durgashtami"]},
+    {"date":"2027-01-17","topic":"Khichdi, Tilkut and Dahi-Chura: winter harvest food traditions of UP and Bihar","festival":null,"date_confidence":"Evergreen cultural explainer; Makar Sankranti 2027 falls on January 14–15.","scope":"Uttar Pradesh and Bihar regional culinary and social customs, contrasted with other Indian winter-harvest dishes.","research_notes":"Explore how Uttar Pradesh and Bihar celebrate the Sankranti season with khichdi, dahi-chura, tilkut, and sesame-jaggery sweets, and briefly contrast these with regional equivalents elsewhere in India. Treat traditional seasonal food beliefs as cultural custom rather than medical claims.","source_ids":["drik_january","drik_makar_sankranti_2027","evergreen_hindu"],"panchang_events":[]},
+    {"date":"2027-01-18","topic":"Pausha Putrada Ekadashi 2027: Smarta observance and traditional story","festival":"Pausha Putrada Ekadashi","date_confidence":"Drik Panchang lists Pausha Putrada Ekadashi on Jan 18, 2027, and Gauna/Vaishnava Pausha Putrada Ekadashi on Jan 19, 2027.","scope":"Hindu Ekadashi observance across North India (UP, Bihar) and beyond; clarify the Jan 18 Smarta vs Jan 19 Vaishnava dates.","research_notes":"Drik Panchang lists Pausha Putrada Ekadashi on January 18, 2027 (alongside Dharma Savarni Manvadi and Masik Karthigai), while placing Gauna/Vaishnava Pausha Putrada Ekadashi on January 19. Explain the significance of Pausha Putrada Ekadashi, clearly state both Smarta and Vaishnava dates, and do not promise guaranteed outcomes from fasting.","source_ids":["drik_january","drik_putrada_ekadashi_2027","drik_hindu_calendar_2027"],"panchang_events":["Pausha Putrada Ekadashi","Dharma Savarni Manvadi","Masik Karthigai"]},
+    {"date":"2027-01-19","topic":"Vaishnava Pausha Putrada Ekadashi, Kurma Dwadashi and Tailang Swami Jayanti","festival":"Vaishnava Pausha Putrada Ekadashi","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 19; timings and sunrise-tithi rules vary by tradition and city.","scope":"Vaishnava Ekadashi traditions plus Varanasi's Tailang Swami Jayanti context; keep Jain Rohini Vrat distinct.","research_notes":"Drik Panchang lists Gauna/Vaishnava Pausha Putrada Ekadashi, Kurma Dwadashi, Tailang Swami Jayanti, and Rohini Vrat (Jain) on January 19, 2027. Explain why Vaishnava traditions observe Ekadashi on Jan 19 using sunrise dashami-viddha rules, and briefly cover Tailang Swami Jayanti in Varanasi alongside Kurma Dwadashi.","source_ids":["drik_january","drik_putrada_ekadashi_2027","drik_hindu_calendar_2027"],"panchang_events":["Gauna Pausha Putrada Ekadashi","Vaishnava Pausha Putrada Ekadashi","Kurma Dwadashi","Tailang Swami Jayanti","Rohini Vrat (Jain)"]},
+    {"date":"2027-01-20","topic":"Budha Pradosh Vrat: Pausha Shukla Trayodashi twilight worship","festival":"Budha Pradosh Vrat","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 20; exact pradosh kaal timings are city-specific.","scope":"Hindu Shiva observance; explain Wednesday Pradosh customs and remind viewers to check local sunset times.","research_notes":"Drik Panchang lists Budha Pradosh Vrat (Pausha Shukla Trayodashi) on January 20, 2027. Explain the significance of Shukla Paksha Pradosh falling on a Wednesday, common household Shiva puja practices, and why sunset-based pradosh timings differ across cities.","source_ids":["drik_january","drik_budha_pradosh_jan","drik_hindu_calendar_2027"],"panchang_events":["Budha Pradosh Vrat"]},
+    {"date":"2027-01-21","topic":"Magh Mela and sacred river bathing: Pausha Purnima to Magha traditions in UP and Bihar","festival":null,"date_confidence":"Evergreen cultural explainer ahead of Pausha Purnima on January 22, 2027.","scope":"Uttar Pradesh (Prayagraj, Varanasi, Ayodhya) and Bihar river-snan traditions, distinguished from other states' customs.","research_notes":"Introduce the traditional winter snana and kalpavas customs along the Ganga and Sangam in Uttar Pradesh and Bihar ahead of Pausha Purnima (Jan 22) and the Magha month (beginning Jan 23 in North India). Stick to documented cultural practices and local safety/civic guidance without overclaiming.","source_ids":["drik_january","drik_pausha_purnima_2027","evergreen_hindu"],"panchang_events":[]},
+    {"date":"2027-01-22","topic":"Pausha Purnima and Shakambhari Purnima 2027: snan, daan and regional observances","festival":"Pausha Purnima","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 22; check local panchang for city-specific snana/vrat windows.","scope":"India-wide explainer with UP and Bihar Pausha Purnima customs, keeping Tamil Thai Pusam and Gregorian Ramalala Pratishtha Diwas distinct.","research_notes":"Drik Panchang lists Pausha Purnima, Pausha Purnima Vrat, Shakambhari Purnima, Thai Pusam (Tamil), Ramalala Pratishtha Diwas, and Anvadhan on January 22, 2027. Explain Pausha Purnima's bathing, charity, and Satyanarayan puja customs in UP and Bihar, Shakambhari Navratri's culmination, and identify Thai Pusam separately as a Tamil Murugan observance.","source_ids":["drik_january","drik_pausha_purnima_2027","drik_shakambhari_2027","drik_hindu_calendar_2027"],"panchang_events":["Pausha Purnima","Pausha Purnima Vrat","Shakambhari Purnima","Thai Pusam (Tamil)","Ramalala Pratishtha Diwas","Anvadhan"]},
+    {"date":"2027-01-23","topic":"Netaji Subhas Chandra Bose Jayanti and Magha Begins in North India","festival":"Subhas Chandra Bose Jayanti","date_confidence":"January 23, 2027 is listed as a regional holiday in eastern states and on Drik Panchang alongside Magha Begins (North India).","scope":"Regional public observance (West Bengal, Odisha, Tripura, Assam) and national historical tribute, kept distinct from the North Indian lunar month marker.","research_notes":"Both India's 2027 holiday schedule and Drik Panchang mark Subhas Chandra Bose Jayanti (Parakram Diwas) on January 23, 2027, while Drik also marks Magha Begins (North India Purnimanta) and Ishti on the same date. Cover Netaji's historical legacy accurately and explain the start of the North Indian Magha lunar month as a distinct calendar marker.","source_ids":["calendar_2027","drik_january","drik_bose_2027","drik_hindu_calendar_2027"],"panchang_events":["Magha Begins (North India)","Subhas Chandra Bose Jayanti","Ishti"]},
+    {"date":"2027-01-24","topic":"Magha month in North India: cultural significance, vrats and regional customs","festival":null,"date_confidence":"Evergreen cultural explainer; Magha Krishna Paksha begins January 23, 2027 in North Indian Purnimanta calendars.","scope":"Uttar Pradesh, Bihar, and North Indian Purnimanta lunar traditions; note that Amanta calendars still count this fortnight as Pausha.","research_notes":"Explain why the Magha lunar month holds special cultural importance in North India (especially UP and Bihar) for snana, daan, Sakat Chauth, Mauni Amavasya, and Basant Panchami, while noting that western and southern Amanta calendars enter Magha after the next Amavasya.","source_ids":["drik_january","drik_hindu_calendar_2027","evergreen_hindu"],"panchang_events":[]},
+    {"date":"2027-01-25","topic":"Sakat Chauth 2027: Lambodara Sankashti Chaturthi vrat, tilkut and moonrise rules","festival":"Sakat Chauth","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 25 (Magha Krishna Chaturthi); moonrise time is city-specific.","scope":"India-wide Sankashti explainer with strong focus on Uttar Pradesh and Bihar Sakat/Til Chauth household traditions.","research_notes":"Drik Panchang places Sakat Chauth and Lambodara Sankashti Chaturthi on Monday, January 25, 2027. Explain why Sakat Chauth (also called Til Chauth or Maghi Chauth) is widely observed in UP and Bihar with sesame-jaggery offerings (tilkut/tilwa), Ganesha worship, and moonrise arghya, reminding viewers that moonrise times vary by city.","source_ids":["drik_january","drik_sakat_chauth_2027","drik_lambodara_2027","drik_hindu_calendar_2027"],"panchang_events":["Sakat Chauth","Lambodara Sankashti"]},
+    {"date":"2027-01-26","topic":"Republic Day 2027: India's Constitution, national celebration and cultural unity","festival":"Republic Day","date_confidence":"January 26, 2027 is India's gazetted national Republic Day holiday.","scope":"Pan-India national observance; keep historical and constitutional facts accurate and respectful.","research_notes":"January 26 commemorates the adoption of the Constitution of India in 1950 and is observed as a national holiday across every state and union territory. Present verified historical background, Kartavya Path parade traditions, and state-level celebrations respectfully without partisan claims.","source_ids":["calendar_2027","drik_january","drik_republic_day_2027"],"panchang_events":["Republic Day"]},
+    {"date":"2027-01-27","topic":"Sankashti moonrise customs: why Chaturthi vrat timings change from city to city","festival":null,"date_confidence":"Evergreen cultural explainer; Sakat Chauth 2027 occurred on January 25.","scope":"Pan-India Hindu calendar literacy, using UP and Bihar examples alongside western and southern cities.","research_notes":"Explain how moonrise-based fasts like Sankashti Chaturthi and Sakat Chauth depend on geographic longitude and latitude, so cities in eastern Bihar/UP see moonrise earlier than cities in western or southern India. Emphasize checking a local panchang for city-specific moonrise times.","source_ids":["drik_january","drik_sakat_chauth_2027","evergreen_hindu"],"panchang_events":[]},
+    {"date":"2027-01-28","topic":"Vivekananda Jayanti (Samvat): why Jayanti dates appear twice in Indian calendars","festival":"Vivekananda Jayanti (Samvat)","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 28 (Magha Krishna Saptami, based on the traditional Samvat tithi).","scope":"India-wide cultural and calendar-literacy feature explaining Gregorian vs Samvat Jayanti dates.","research_notes":"Drik Panchang lists Vivekananda Jayanti (Samvat) on January 28, 2027 (Magha Krishna Saptami), separate from the Gregorian National Youth Day on January 12. Explain how Indian calendars preserve both the Gregorian birth date and the lunar tithi of birth (Pausha/Magha Krishna Saptami by regional naming).","source_ids":["drik_january","drik_vivekananda_2027","drik_hindu_calendar_2027"],"panchang_events":["Vivekananda Jayanti (Samvat)"]},
+    {"date":"2027-01-29","topic":"Kalashtami and Masik Krishna Janmashtami: Magha Krishna Ashtami traditions","festival":"Kalashtami","date_confidence":"Listed in Drik Panchang's 2027 monthly calendar on January 29; detailed timings use New Delhi and vary by city.","scope":"Hindu monthly observances; keep Kalabhairava worship (Kalashtami) and Krishna worship (Masik Krishna Janmashtami) distinct.","research_notes":"Drik Panchang lists both Kalashtami and Masik Krishna Janmashtami on Magha Krishna Ashtami, January 29, 2027. Explain why both monthly Ashtami observances occur on Krishna Ashtami while remaining distinct devotional traditions (Bhairava and Krishna), and note regional variation.","source_ids":["drik_january","drik_hindu_calendar_2027","evergreen_hindu"],"panchang_events":["Kalashtami","Masik Krishna Janmashtami"]},
+    {"date":"2027-01-30","topic":"Gandhi Punyatithi (Martyrs' Day): remembrance, ahimsa and prayer traditions","festival":"Gandhi Punyatithi","date_confidence":"January 30, 2027 is the fixed Gregorian anniversary observed across India as Martyrs' Day / Gandhi Punyatithi.","scope":"Pan-India historical and civic remembrance; keep factual and respectful.","research_notes":"Drik Panchang notes Gandhi Punyatithi on January 30, 2027, marking the anniversary of Mahatma Gandhi's assassination in 1948 and observed across India as Martyrs' Day (Shaheed Diwas). Focus on verified history, Raj Ghat commemorations, interfaith prayer traditions, and the principle of ahimsa.","source_ids":["drik_january","calendar_2027","evergreen_hindu"],"panchang_events":["Gandhi Punyatithi"]},
+    {"date":"2027-01-31","topic":"Solar vs lunar dates in Indian festivals: lessons from January's calendar","festival":null,"date_confidence":"Evergreen cultural explainer summarizing solar and lunar festival reckoning across India.","scope":"India-wide calendar literacy, comparing UP/Bihar lunar observances with Tamil, Assamese, and Punjabi solar traditions.","research_notes":"Wrap up January 2027 by explaining why festivals like Makar Sankranti, Pongal, and Magh Bihu track the Sun's entry into Makara (nearly fixed around Jan 14–15), while Ekadashi, Pausha Purnima, and Sakat Chauth follow lunar tithis that shift each Gregorian year.","source_ids":["drik_january","drik_hindu_calendar_2027","drik_makar_sankranti_2027"],"panchang_events":[]}
   ]
 }
