@@ -428,7 +428,7 @@ Date range: 2026-11-18 to 2026-12-31 (Asia/Kolkata)
 
 | Slot | Time IST | Source | Type | Topic | Festival date | Tradition | Status |
 |---:|:---:|---|---|---|:---:|---|---|
-| 1 | 06:00 | batch | daily_panchang_rashifal | आज का पंचांग: तिथि, नक्षत्र और राहु काल (2026-12-16) |  |  | planned |
+| 1 | 06:00 | batch | daily_panchang_rashifal | आज का पंचांग: तिथि, नक्षत्र और राहु काल (2026-12-16) |  |  | scheduled |
 | 2 | 07:30 | batch | regional_customs | भक्ति यात्राओं में स्थानीय भोजन |  |  | planned |
 | 3 | 09:00 | legacy | legacy_daily | Losoong after the holiday: harvest stories and Sikkimese community life |  |  | legacy_managed |
 | 4 | 10:30 | batch | story_history | इतिहास की झलक: भक्ति साहित्य में प्रकृति |  |  | planned |
