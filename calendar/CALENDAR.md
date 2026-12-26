@@ -623,7 +623,7 @@ Date range: 2026-11-18 to 2026-12-31 (Asia/Kolkata)
 
 | Slot | Time IST | Source | Type | Topic | Festival date | Tradition | Status |
 |---:|:---:|---|---|---|:---:|---|---|
-| 1 | 06:00 | batch | tithi_and_dates | आज का पंचांग: तिथि, नक्षत्र और राहु काल (2026-12-29) |  |  | planned |
+| 1 | 06:00 | batch | tithi_and_dates | आज का पंचांग: तिथि, नक्षत्र और राहु काल (2026-12-29) |  |  | scheduled |
 | 2 | 07:30 | batch | regional_customs | क्षेत्रीय पूजा सामग्री का परिचय |  |  | planned |
 | 3 | 09:00 | legacy | legacy_daily | New Year's Eve in India: calendars, communities and year-end traditions |  |  | legacy_managed |
 | 4 | 10:30 | batch | story_history | इतिहास की झलक: शिल्पकारों का पर्व अर्थतंत्र |  |  | planned |
