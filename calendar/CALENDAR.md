@@ -638,7 +638,7 @@ Date range: 2026-11-18 to 2026-12-31 (Asia/Kolkata)
 
 | Slot | Time IST | Source | Type | Topic | Festival date | Tradition | Status |
 |---:|:---:|---|---|---|:---:|---|---|
-| 1 | 06:00 | batch | daily_panchang_rashifal | आज का पंचांग: तिथि, नक्षत्र और राहु काल (2026-12-30) |  |  | planned |
+| 1 | 06:00 | batch | daily_panchang_rashifal | आज का पंचांग: तिथि, नक्षत्र और राहु काल (2026-12-30) |  |  | scheduled |
 | 2 | 07:30 | batch | regional_customs | गाँव और शहर के व्रत अनुभव |  |  | planned |
 | 3 | 09:00 | batch | regional_customs | क्षेत्रीय विविधता: गाँव और शहर के व्रत अनुभव |  |  | planned |
 | 4 | 10:30 | batch | story_history | इतिहास की झलक: मौसमी अन्न और सामुदायिक भोज |  |  | planned |
